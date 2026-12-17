@@ -83,12 +83,12 @@ ShelfLife AI 2.0 proposes an integrated platform with three core capabilities:
 
 ## 10. Team
 
-Team Name: [Your Team Name]
+Team Name: Tech Titans
 
 Team Members:
-- [Member 1]
-- [Member 2]
-- [Member 3, if applicable]
+- Bharath K
+- Anupriya R
+- Gnnanasai R
 
 ---
 
