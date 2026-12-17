@@ -5,7 +5,7 @@
 
 **Event:** HackNorth – Polar Edition 2026  
 **Track:** Open Innovation  
-**Team:** [Your Team Name]
+**Team:** Tech titans
 
 ## 1. Overview
 
